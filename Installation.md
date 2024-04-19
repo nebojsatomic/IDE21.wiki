@@ -10,7 +10,7 @@ Start the build and the containers with
 
 `$ docker-compose up`
 
-Now you can go to `https://localhost`  for website, and `https://localhost/adm`  for administration panel.
+Now you can go to https://localhost  for website, and https://localhost/adm  for administration panel. Default user and pass is 'proba'. You'll need to proceed with self-signed certificate in your browser.
 
 Administration URL can be changed to anything you want, that way you will be hiding the login page from anybody else who doesn't know where the administration area is located. 
-This is done by editing the `adminUrl` variable in `src/legacy/dev-application/config/config.ini` for example to `someotherurlthatonlyyouknow` , and you can then access the admin panel on `https://localhost/someotherurlthatonlyyouknow`
+This is done by editing the `adminUrl` variable in `src/legacy/dev-application/config/config.ini` for example to `someotherurlthatonlyyouknow` , and you can then access the admin panel on https://localhost/someotherurlthatonlyyouknow
